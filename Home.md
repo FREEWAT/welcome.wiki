@@ -11,3 +11,10 @@ Add here a description of models to incorporate, and information about their inp
 
 Add here information about data models used for various hydrological models and GIS data
 
+## Coding guidelines
+
+Add here informations about coding standards, good practices and more
+
+## GUI guidelines
+
+Add here informations and guidelines about graphical user interfaces
