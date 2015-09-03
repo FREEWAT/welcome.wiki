@@ -21,6 +21,7 @@ Add here informations and guidelines about graphical user interfaces
 
 ## Links to documentation
 
-- [QGIS development documentation]
-- [Spatialite development documentation]
-- [PostGIS development documentation]
+- [[Python development documentation]]
+- [[QGIS development documentation]]
+- [[Spatialite development documentation]]
+- [[PostGIS development documentation]]
