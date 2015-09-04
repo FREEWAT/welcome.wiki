@@ -30,4 +30,3 @@ You will find informations and guidelines about graphical user interfaces in the
 - [[Python development documentation]]
 - [[QGIS development documentation]]
 - [[Spatialite development documentation]]
-- [[PostGIS development documentation]]
