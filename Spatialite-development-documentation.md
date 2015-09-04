@@ -6,12 +6,10 @@ This is a series of links to documentation on how to use SpatiaLite, the embedde
 - Official Quickstart : https://www.sqlite.org/quickstart.html
 - SQLite tutorial : http://zetcode.com/db/sqlite/
 
-
 # SQL
 
 - A gentle SQL introduction with SQLite : https://github.com/tthibo/SQL-Tutorial
 - SQL tutorial from W3schools : http://www.w3schools.com/SQl/default.asp
-- 
 
 # SpatiaLite
 
