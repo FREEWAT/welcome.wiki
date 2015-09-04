@@ -1,4 +1,4 @@
-# Welcome to the FREEWAT project's wiki !
+# Welcome to FREEWAT project's wiki !
 
 This is the main location for FREEWAT development resources. This mainly concerns FREEWAT WP2.
 Do not hesitate to add information.
@@ -17,13 +17,16 @@ Add here information about data models used for various hydrological models and 
 
 ## Coding guidelines
 
+You will find informations about FREEWAT development organsization in the following document : 
+- [[FREEWAT new developer's guide]] / coming soon
+
 You will find informations about coding standards, good practices and more in the following document : 
-- [[FREEWAT Coding guidelines]]
+- [[FREEWAT Coding guidelines]] / coming soon
 
 ## GUI guidelines
 
 You will find informations and guidelines about graphical user interfaces in the following document : 
-- [[FREEWAT GUI Guidelines]]
+- [[FREEWAT GUI Guidelines]] / coming soon
 
 ## Links to documentation
 
