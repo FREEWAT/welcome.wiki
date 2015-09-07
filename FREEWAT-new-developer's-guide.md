@@ -8,4 +8,4 @@ number and type of branches are set according to the following list (partner res
 - Irrigation management and crop modeling (SSSA) in branch [irrigation_management_and_crop_modeling](https://github.com/FREEWAT/freewat/tree/irrigation_management_and_crop_modeling)
 - Pre-processing tools (IDAEA- CISIC) branch [preprocessing_tools](https://github.com/FREEWAT/freewat/tree/preprocessing_tools)
 - Lake/aquifer interaction (SUPSI) branch [lake_aquifer_interaction](https://github.com/FREEWAT/freewat/tree/lake_aquifer_interaction)
-- Pre-processing for time series analysis (SUPSI) branch [preprocessing_for_time_series_analysis](https://github.com/FREEWAT/freewat/tree/preprocessing_for_time_series_analysis)
+- Pre-processing for time series analysis (SUPSI) in branch [preprocessing_for_time_series_analysis](https://github.com/FREEWAT/freewat/tree/preprocessing_for_time_series_analysis)
