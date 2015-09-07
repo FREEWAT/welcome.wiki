@@ -1,4 +1,4 @@
-The [github master branch](https://github.com/FREEWAT/freewat) is the reference. Please do not commit changes directly there. To include code in the master branch, use Pull Requests (PR)
+The [github master branch](https://github.com/FREEWAT/freewat) is the reference. Please do not commit changes directly there. To include code in the master branch, use Pull Requests (PR) to have another developer peer-review the code prior to merging in master.
 
 Development task will be managed by a specific branch. Therefore, in compliance with the Tasks of WP.2,
 number and type of branches are set according to the following list (partner responsible in bracket)
