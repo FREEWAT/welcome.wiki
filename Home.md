@@ -11,7 +11,7 @@ Discussions and advices can be found on the [mailing list](mailto:freewat@librel
   - [web client](https://webchat.freenode.net/) (because IRC doesn't work at some places or you don't want to install an IRC client)
 
 **Mailing list**:
-  - to subscribe, just send an email to freewat@librelist.com
+  - to subscribe, just send an email to freewat@librelist.com you will receive a confirmation demand
   - mailing list archive can be found [here](http://librelist.com/browser/freewat/).
 
 ## Models
