@@ -11,3 +11,29 @@ number and type of branches are set according to the following list (partner res
 - Pre-processing tools (IDAEA- CISIC) branch [preprocessing_tools](https://github.com/FREEWAT/freewat/tree/preprocessing_tools)
 - Lake/aquifer interaction (SUPSI) branch [lake_aquifer_interaction](https://github.com/FREEWAT/freewat/tree/lake_aquifer_interaction)
 - Pre-processing for time series analysis (SUPSI) in branch [preprocessing_for_time_series_analysis](https://github.com/FREEWAT/freewat/tree/preprocessing_for_time_series_analysis)
+
+
+#QGIS plugins
+
+The Graphical User Interface is structured around [QGIS](http://www.qgis.org/fr/site/) thanks to it's plugin mechanism. The plugins are written in python and the GUI heavilly relies on [Qt4](https://en.wikipedia.org/wiki/Qt_%28software%29).
+
+In a nutshell, a python plugin is a directory where you will find at least 2 files:
+  - __init__.py: in which a function that returns a plugin instance is defined.
+  - metadata.txt: which describes the plugin and flags the directory as a plugin directory
+
+## Python resources
+
+If you need to learn python and you are in a hurry, then a crash course can be found [here](http://hetland.org/writing/instant-python.html). If you want a more "in depth" introduction than read [this](https://docs.python.org/2/tutorial/index.html).
+
+Python has a lot of good practice that can be learned by using pylint on your code.
+
+## PyQt resources
+
+For a quick overview see [here](https://www.safaribooksonline.com/blog/2014/01/22/create-basic-gui-using-pyqt/). The tutorial is useful because it presents the new signal/slot syntax and the direct use of .ui files (i.e. without the need of pyuic4).
+
+Since Qt is written in C++, you wil often need to refer to the classes documentation that you will find [here](http://doc.qt.io/qt-4.8/).
+
+## QGIS python plugins
+
+The main developer resources is [here](http://docs.qgis.org/testing/en/docs/pyqgis_developer_cookbook/)
+
