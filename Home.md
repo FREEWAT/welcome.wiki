@@ -3,6 +3,8 @@
 This is the main location for FREEWAT development resources. This mainly concerns FREEWAT WP2.
 Do not hesitate to add information.
 
+Discussions and advices can be found on the [mailing list](mailto:freewat@librelist.com) (just send an email to freewat@librelist.com) or IRC #freewat chanel on freenode (server irc.freenode.net/8001).
+
 ## Models
 
 Add here a description of models to incorporate, and information about their input, output, data formats and content. Create specific pages if needed.
