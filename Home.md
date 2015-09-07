@@ -3,7 +3,16 @@
 This is the main location for FREEWAT development resources. This mainly concerns FREEWAT WP2.
 Do not hesitate to add information.
 
-Discussions and advices can be found on the [mailing list](mailto:freewat@librelist.com) (just send an email to freewat@librelist.com) or IRC #freewat chanel on freenode (server irc.freenode.net/8001). Mailing list archive is [here](http://librelist.com/browser/freewat/).
+Discussions and advices can be found on the [mailing list](mailto:freewat@librelist.com) or IRC #freewat channel on freenode.
+
+**IRC**: 
+  - server: irc.freenode.net/8001
+  - channel: #freewat
+  - [web client](https://webchat.freenode.net/) (because IRC doesn't work at some places or you don't want to install an IRC client)
+
+**Mailing list**:
+  - to subscribe, just send an email to freewat@librelist.com
+  - mailing list archive can be found [here](http://librelist.com/browser/freewat/).
 
 ## Models
 
