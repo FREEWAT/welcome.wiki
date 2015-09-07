@@ -27,13 +27,19 @@ If you need to learn python and you are in a hurry, then a crash course can be f
 
 Python has a lot of good practice that can be learned by using pylint on your code.
 
+For more resources see the [Python development documentation]
+
 ## PyQt resources
 
 For a quick overview see [here](https://www.safaribooksonline.com/blog/2014/01/22/create-basic-gui-using-pyqt/). The tutorial is useful because it presents the new signal/slot syntax and the direct use of .ui files (i.e. without the need of pyuic4).
 
 Since Qt is written in C++, you wil often need to refer to the classes documentation that you will find [here](http://doc.qt.io/qt-4.8/).
 
+For more resources see the []
+
 ## QGIS python plugins
 
 The main developer resources is [here](http://docs.qgis.org/testing/en/docs/pyqgis_developer_cookbook/)
+
+For more resources see the [QGIS development documentation]
 
